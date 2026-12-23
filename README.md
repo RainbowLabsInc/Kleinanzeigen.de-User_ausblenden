@@ -24,6 +24,8 @@ Manche Anbieter tauchen in jeder Suche wieder auf: mit Lockpreisen wie **„2 �
 
 **Dieses Userscript ergänzt eine Blockliste.** Neben dem Preis jeder Anzeige sitzt ein Button „Ausblenden“. Damit blockierst du den Anbieter oder blendest nur diese eine Anzeige aus. Alle Anzeigen blockierter Anbieter werden danach eingeklappt oder verschwinden ganz. Die Liste lässt sich exportieren und weitergeben. Fremde Listen führst du nach einer Vorschau mit deiner eigenen zusammen oder abonnierst sie, dann aktualisieren sie sich täglich selbst, ähnlich wie Filterlisten gegen Werbung.
 
+> **Lieber alles in einem?** Dieses Script steckt unverändert auch im [Superscript](https://github.com/RainbowLabsInc/Kleinanzeigen.de_Superscript), zusammen mit [Anzeige melden](https://github.com/RainbowLabsInc/Kleinanzeigen.de_Anzeige_melden), Preisverlauf, gespeicherten Suchen, Stichwortfilter sowie Export & Import. Beim Wechsel zieht die Blockliste nicht von selbst um: Bitte vorher exportieren, siehe [Umstieg von den einzelnen Scripts](https://github.com/RainbowLabsInc/Kleinanzeigen.de_Superscript#umstieg-von-den-einzelnen-scripts).
+
 <p align="center">
   <img src="assets/vorschau-menue.png" alt="Menü am Button Ausblenden: Anbieter erkannt, Name und Notiz, Button Anbieter blockieren" width="480">
   <br><sub>Das Menü am Button „Ausblenden“ (Darstellung an einer nachgebauten Seite).</sub>
